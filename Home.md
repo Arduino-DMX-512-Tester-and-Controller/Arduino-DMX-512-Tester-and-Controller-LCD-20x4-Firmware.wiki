@@ -261,6 +261,10 @@ Permite convertir entre números decimales y binarios que representan los sistem
 - El canal inicial, canal final y tiempo son seleccionables
 - Permite secuenciar canales manualmente desde el encoder
 
+Ejemplo:
+- Selecciono "Delay" de 100 (100x10= 1000 mS), "First CH" 001 y "Final CH" 512
+El resultado es una secuencia desde el canal 1 hasta el 512 y el paso entre los canales lo hace cada segundo
+
 ***
 
 #### **Config**
@@ -317,6 +321,8 @@ Permite llenar los valores de los canales, multiplicando los canales seleccionad
 Ejemplos:
 - si First CH = 1, Multiply = 1, Quantity = 512, los 512 canales adoptan el valor de Value
 - si First CH = 1, Multiply = 3, Quantity = cada 3 canales, iniciando en el 1 hasta el 512, adoptan el valor de Value
+- Seleccionamos: "Value" = 255, "First CH" = 001, "Multiply" = 003, "Quantity" = 170 y "Apply"
+  - El resultado es: 170 canales a partir del canal 1 hasta el 510, de 3 en 3 con el valor 255
 
 ***
 
