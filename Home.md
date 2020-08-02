@@ -1,6 +1,6 @@
 # **Arduino-DMX-512-Tester-and-Controller**
 
-# **LCD 20x4**
+# **LCD - 20x4**
 
 ***
 
@@ -8,13 +8,149 @@ Herramienta Open Hardware, para pruebas y control de iluminación de espectácul
 
 ***
 
-![](https://bytebucket.org/daniel3514/0066-arduino-dmx-512-tester-controller/raw/4defa7c9bac5b5197830ca771d9cdd4b03aa369b/Firmware/v1.9/LCD%20media/Initial.PNG)
+## **Versión actual**
 
-* Navegación desde encoder de fácil acceso e intuitivo
-* Inserción rápida de valores desde el teclado numérico y encoder
-* Función para ubicar luminaria desde el canal seleccionado
-* Arranque con universo DMX preseleccionado
-* Selección de opciones de memoria al arranque 
+![follows](https://img.shields.io/github/followers/Arduino-DMX-512-Tester-and-Controller?style=social)
+
+
+**Hardware**
+
+![size](https://img.shields.io/github/repo-size/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware)
+
+[![version](https://img.shields.io/badge/version-2.2_release-brightgreen.svg)](CHANGELOG.md)
+[![license](https://img.shields.io/badge/licence-GNU_GPL_v3.0-blue)](https://github.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/blob/master/LICENCE.md)
+
+![GitHub issues](https://img.shields.io/github/issues/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware)
+
+![GitHub forks](https://img.shields.io/github/forks/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware?style=social)
+![GitHub stars](https://img.shields.io/github/stars/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware?style=social)
+
+![GitHub_downloads](https://img.shields.io/github/downloads/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware/total)
+
+**Firmware**
+
+![size](https://img.shields.io/github/repo-size/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware)
+
+[![version](https://img.shields.io/badge/version-0.8_release-brightgreen.svg)](CHANGELOG.md)
+[![license](https://img.shields.io/badge/licence-OSHW%20v1.0-blue)](https://github.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware/blob/master/LICENCE.md)
+
+![GitHub issues](https://img.shields.io/github/issues/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Hardware)
+
+![GitHub forks](https://img.shields.io/github/forks/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware?style=social)
+![GitHub stars](https://img.shields.io/github/stars/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware?style=social)
+
+![GitHub_downloads](https://img.shields.io/github/downloads/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/total)
+
+***
+
+## **Basado en:**
+
+- [Arduino Mega 2560 Rev-3](http://www.arduino.cc/en/Main/ArduinoBoardMega2560)
+- [Librería Arduino cuatro universos DMX v0.3 - Deskontrol](http://www.deskontrol.net/blog/libreria-arduino-cuatro-universos-dmx/)
+- [Libreria LCD v1.2.1 - Francisco Malpartida](https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home)
+- [Simulación en Proteus de Arduino - Microcontrolandos](http://microcontrolandos.blogspot.mx/2012/12/arduino-componentes-para-o-proteus.html)
+- [Encoder](http://www.robodosis.net/2013/01/encoder-rotativo-mecanico-con-pic16f877a_2.html)
+
+***
+
+## **Caracteristicas**
+
+**Firmware**
+- Navegación desde encoder, intuitivo y de fácil acceso
+- Inserción rápida de valores desde el teclado numérico y encoder
+- Función para ubicar luminaria desde el canal seleccionado
+- Arranque con universo DMX preseleccionado
+- Selección de opciones de memoria al arranque
+- Acceso rápido a opciones de memoria
+- Función de Black Out desde el menú Memory Options
+- 4 modos de control DMX:
+    - Unitary
+    - Matrix
+    - Multiply
+    - Chaser
+    - Config
+- Control de contraste de LCD desde desde el menu Config
+- Acceso rápido desde el teclado al LCD back light
+
+**Hardware**
+- Esquemático, PCB y simulador en Proteus v8.0 SP1
+- Simulación en Proteus v7.7 SP2 y v8.0 SP1
+- LCD de 4x20 con backlight y contraste controlado por software
+- Alimentación desde USB, baterías o fuente de alimentación externa
+- Encoder para navegacion entre menu
+- Teclado numérico 4x4
+- Interruptor de on/off
+- Salida DMX desde bornera, XLR de 3 pin y XLR de 5 pin
+- Leds de estado de salida DMX
+- Aclarar que para este proyecto se utilizó un Arduino Mega hecho en China
+- Regulador para fuente externa, el arduino se calienta
+- Bornera para salida de fuente regulada de 5V para uso general
+- Led para salida de fuente regulada
+- Botón de reset
+- Opto acoplado a salida de dmx
+- Convertidor de DC/DC para aislamiento de DMX
+- SW de palanca para invertir polaridad de salida de DMX
+- Jumper default eeprom
+- Driver para luz led como lampara
+- SW para Key Light
+- SW para Ext Light
+- Espaciadores para fijación
+- Leyendas de conexión
+
+***
+
+## **Instalación de librerías DMX**
+
+- Instalar Arduino IDE v1.0.6 (carpeta .../Software/) (Windows 10 64 bits, ok!)
+
+- Instalar la librería del encoder:
+  - Menú Sketch, Importar librería, Add Library
+  - Seleccionar el archivo Encoder.zip (carpeta .../Firmware/Documentacion/Librerias/)
+  - Abrir
+  - Mensaje: Library added to you libraries
+
+- Instalar la librería del LCD:
+  - Menú Sketch, Importar librería, Add Library
+  - Seleccionar el archivo LiquidCrystal_V1.2.1.zip (carpeta .../Firmware/Documentacion/Librerias/)
+  - Abrir
+  - Mensaje: Library added to you libraries
+
+- Instalar la librería del DMX:
+  - Copiar la carpeta DMX desde .../Firmware/Documentacion/Librerias/DMX/Dmx/
+  - Pegarla en la carpeta de .../Arduino/libraries/ el los archivos de programa (para el caso de Windows 10 64 bits, C:\Program Files (x86)\Arduino\libraries)
+  - Reiniciar Arduino IDE
+  - Revisar el menú Sketch, Importar librería..., Dmx
+
+- Cargando el Firmware:
+  - Seleccionar el firmware que vamos a cargar
+  - Lo abrimos desde Arduino IDE
+  - Menú Herramientas, Tarjeta, Arduino Mega 2560 or Mega ADK
+  - Conectar el Arduino Mega al PC
+  - Verificar que Windows lo dé de alta correctamente:
+    - Panel de control\Sistema y seguridad\Sistema
+    - Administrador de dispositivos
+    - Puertos (COM y LPT)
+      - Arduino Mega 2560 (COMx)
+  - En Arduino IDE seleccionamos nuestro Arduino Mega:
+    - Menú Herramientas, Puerto Serial, COMx
+  - Clic en el icono Cargar...
+  - Salen estos errores:
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: stk500v2_recv(): checksum error
+    - avrdude: verification error, first mismatch at byte 0x0b60 0x50 != 0xd7
+    - avrdude: verification error; content mismatch
+
+***
+
+
+
+
 
 ![](https://bytebucket.org/daniel3514/0066-arduino-dmx-512-tester-controller/raw/4defa7c9bac5b5197830ca771d9cdd4b03aa369b/Firmware/v1.9/LCD%20media/Memory.PNG)
 
