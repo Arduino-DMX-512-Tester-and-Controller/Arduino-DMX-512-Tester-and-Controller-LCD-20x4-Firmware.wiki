@@ -244,8 +244,20 @@ Permite convertir entre números decimales y binarios que representan los sistem
 
 #### **Memory**
 
-![](https://github.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/blob/master/media/Memory.PNG)
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Memory.PNG)
 
+Opciones de memoria EEPROM
+- "b", muestra el banco de memoria actual
+- **Save** guarda los canales actuales en un banco seleccionable
+- **Load** carga un banco de memoria
+- **Clear** borra un banco de memoria seleccionable
+- **ClearAll** borra todos los bancos de memoria
+- **EmptyRam** pone en 0 los canales actuales que estan alojados en la RAM
+- **BlackOut** pone en 0 los canales actuales que estan alojados en la RAM, temporalmente hasta que se quite esta opcion
+
+#### **Secuencer**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Secuencer.PNG)
 
 * Control DMX Secuencer, permite secuenciar entre los universos guardados en la memoria EEPROM con un tiempo seleccionado
 * Control DMX Multiply, permite llenar valores multiplicando los canales seleccionados
