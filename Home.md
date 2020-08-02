@@ -1,10 +1,12 @@
+# **Arduino-DMX-512-Tester-and-Controller**
+
+# **LCD 20x4**
+
 ***
 
-## ** Current Version: **
+Herramienta Open Hardware, para pruebas y control de iluminación de espectáculos a través del protocolo [DMX-512](http://es.wikipedia.org/wiki/Digital_Multiplex), ideal para hacer pruebas rápidas en instalaciones fijas o temporales de iluminación, sin la necesidad de instalar consolas de iluminación, interfaces o computadoras en ambientes al intemperie, hostiles o de difícil acceso.
 
-### ** [Firmware v1.9](https://bitbucket.org/daniel3514/0066-arduino-dmx-512-tester-controller/src/2eeeb2e56812ff3a4889d116e8094a5c8ca93d9a/Firmware/?at=master) **
-
-* Compatible con Hardware v0.7
+***
 
 ![](https://bytebucket.org/daniel3514/0066-arduino-dmx-512-tester-controller/raw/4defa7c9bac5b5197830ca771d9cdd4b03aa369b/Firmware/v1.9/LCD%20media/Initial.PNG)
 
