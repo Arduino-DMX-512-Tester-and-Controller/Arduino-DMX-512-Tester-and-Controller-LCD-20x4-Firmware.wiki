@@ -1,4 +1,4 @@
-# **Arduino-DMX-512-Tester-and-Controller**
+# **Arduino DMX-512 Tester and Controller**
 
 # **LCD - 20x4**
 
@@ -148,6 +148,17 @@ Herramienta Open Hardware, para pruebas y control de iluminación de espectácul
 
 ***
 
+## **Teclado**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/Teclado/Teclado.PNG)
+
+- **A** Max Value, pone el valor maximo del item que se esta editando
+- **B** Min Value, pone el valor minimo del item que se esta editando
+- **C** Locate Channel, parpadea entre 0 y 255 el canal seleccionado
+- **D** Analog Value, permite cambiar el valor dinamicamente desde el encoder en el canal seleccionado
+- **#** Back light, enciende o apaga el backlight del LCD
+- ***** External Light, enciende o apaga la luz externa
+
 ## **Menu de opciones**
 
 El archivo [User Case Diagram](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/User%20Case%20Diagram/User%20Case%20Diagram.pdf), muestra los menus y sub menus en el orden de seleccion
@@ -156,19 +167,21 @@ El archivo [User Case Diagram](https://raw.githubusercontent.com/Arduino-DMX-512
 
 ***
 
-## **Pantallas de opciones**
-
 ### **EEPROM Default**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/EEPROM%20Default.PNG)
 
 Muestra el banco de memoria preseleccionado, se ve reflejado en el universo DMX que se va a cargar
 
+***
+
 ### **EEPROM Default ok**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/EEPROM%20Default%20ok.PNG)
 
 Cuendo el jumper en la placa esta puesto al arranque, borra todos los bancos de memoria y regresa a los valores defaults, quitar el jumper cuando lo pida
+
+***
 
 ### **Pantalla inicial**
 
@@ -177,11 +190,15 @@ Cuendo el jumper en la placa esta puesto al arranque, borra todos los bancos de 
 - Se mantiene estatica, hasta clic en encoder
 - En "M-", muestra la memoria cargada preseleccionada, con el universo previamente grabado
 
+***
+
 ### **Pantalla licenciamiento**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Initial%20licence.PNG)
 
 Muestra las licencias, y las versiones instaladas
+
+***
 
 ### **Initial Memory**
 
@@ -192,17 +209,23 @@ Aqui estan las opciones para el banco de memoria precargado, las opciones son:
 - Load, cargar un banco de memoria, permite seleccionar que banco se carga
 - Clear, borrar un banco de memoria desde la EEPROM, permite seleccionar el banco
 
+***
+
 ### **Menu de control**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Options.PNG)
 
 Menú para seleccionar modos de control, configuraciones y herramientas
 
+***
+
 #### **Convert**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Convert.PNG)
 
 Permite convertir entre números decimales y binarios que representan los sistemas con direccionamiento desde un dip switch
+
+***
 
 #### **Unitary**
 
@@ -211,6 +234,8 @@ Permite convertir entre números decimales y binarios que representan los sistem
 - Permite seleccionar y modificar 8 canales específicos ademas de mostrar el valor actual
 - Acceso a menu de memoria
 - Muestra el banco actual
+
+***
 
 #### **Matrix**
 
@@ -224,6 +249,8 @@ Permite convertir entre números decimales y binarios que representan los sistem
 - Acceso a menu de memoria
 - Muestra el banco actual
 
+***
+
 #### **Chaser**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Chaser.PNG)
@@ -231,6 +258,8 @@ Permite convertir entre números decimales y binarios que representan los sistem
 - Permite secuenciar canales de forma automática
 - El canal inicial, canal final y tiempo son seleccionables
 - Permite secuenciar canales manualmente desde el encoder
+
+***
 
 #### **Config**
 
@@ -241,6 +270,8 @@ Permite convertir entre números decimales y binarios que representan los sistem
 - **Contrast** 0-255, contraste de LCD
 - **BankInit** selecciona el banco de memoria que se carga al arranque
 - **About** versiones y licencias
+
+***
 
 #### **Memory**
 
@@ -255,16 +286,35 @@ Opciones de memoria EEPROM
 - **EmptyRam** pone en 0 los canales actuales que estan alojados en la RAM
 - **BlackOut** pone en 0 los canales actuales que estan alojados en la RAM, temporalmente hasta que se quite esta opcion
 
+***
+
 #### **Secuencer**
 
 ![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Secuencer.PNG)
 
-* Control DMX Secuencer, permite secuenciar entre los universos guardados en la memoria EEPROM con un tiempo seleccionado
-* Control DMX Multiply, permite llenar valores multiplicando los canales seleccionados
-* Memory, opciones de memoria EEPROM y RAM, accesible desde cualquier control
-* 8 Bancos de memoria para almacenar, cargar y borrar los valores actuales, accesible desde el menú Memory
+Permite secuenciar entre los universos guardados en la memoria EEPROM con un tiempo seleccionado
+- **Delay** tiempo entre pasos de bancos de memoria, el numero seleccionado x 100 da el tiempo en mS
+- **FirsBank** primer banco de memoria
+- **FinalBank** ultimo banco de memoria
+- **Start** inicia y para la secuencia
+- **Bank** muentra el banco actual
 
-* Teclado numérico
+#### **Multiply**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Multiply.PNG)
+
+Permite llenar los valores de los canales, multiplicando los canales seleccionados
+- "b", muestra el banco actual
+- **Value** valor que se va a poner a los canales que se multipliquen
+- **First CH** canal inicial
+- **Multiply** numero de saltos entre canales
+- **Quantity** cantidad de veces que se repiten los saltos
+- **Memory** acceso a memoria
+- **Apply** aplica la multiplicacion
+
+Ejemplos:
+- si First CH = 1, Multiply = 1, Quantity = 512, los 512 canales adoptan el valor de Value
+- si First CH = 1, Multiply = 3, Quantity = cada 3 canales, iniciando en el 1 hasta el 512, adoptan el valor de Value
 
 ***
 
