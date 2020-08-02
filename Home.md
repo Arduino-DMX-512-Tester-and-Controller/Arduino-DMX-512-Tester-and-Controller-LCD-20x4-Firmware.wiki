@@ -204,17 +204,54 @@ Menú para seleccionar modos de control, configuraciones y herramientas
 
 Permite convertir entre números decimales y binarios que representan los sistemas con direccionamiento desde un dip switch
 
+#### **Unitary**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Unitary.PNG)
+
+- Permite seleccionar y modificar 8 canales específicos ademas de mostrar el valor actual
+- Acceso a menu de memoria
+- Muestra el banco actual
+
+#### **Matrix**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Matrix.PNG)
+
+- Muestra una matriz de 3 x 5 con los valores de los canales mostrados
+- Canal inicial y final seleccionables
+- Canales modificables y editables
+- "c", muestra el canal actual
+- los dos canales de la esquina de arriba derecha, muestra entre que canales esta ubicado
+- Acceso a menu de memoria
+- Muestra el banco actual
+
+#### **Chaser**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Control%20Chaser.PNG)
+
+- Permite secuenciar canales de forma automática
+- El canal inicial, canal final y tiempo son seleccionables
+- Permite secuenciar canales manualmente desde el encoder
+
+#### **Config**
+
+![](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/media/Config.PNG)
+
+- **KeyLight** 0-255, dimmer de luz de teclas
+- **BackLight** 0-255, dimmer de luz de LCD
+- **Contrast** 0-255, contraste de LCD
+- **BankInit** selecciona el banco de memoria que se carga al arranque
+- **About** versiones y licencias
+
+#### **Memory**
+
+![](https://github.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/blob/master/media/Memory.PNG)
 
 
-
-* Unitary, permite seleccionar 8 canales específicos ademas de mostrar el valor actual
-* Control DMX Matrix, muestra una matriz de 3 x 5 con los valores de los canales mostrados, canal inicial y final seleccionable
-* Control DMX Chaser, permite secuenciar canales de forma automática, el canal inicial, canal final y tiempo son seleccionables, permite secuenciar canales manualmente desde el encoder
 * Control DMX Secuencer, permite secuenciar entre los universos guardados en la memoria EEPROM con un tiempo seleccionado
 * Control DMX Multiply, permite llenar valores multiplicando los canales seleccionados
 * Memory, opciones de memoria EEPROM y RAM, accesible desde cualquier control
 * 8 Bancos de memoria para almacenar, cargar y borrar los valores actuales, accesible desde el menú Memory
-* Config, permite asignar el valor del Backlight, Key Light, Contraste y Bank Init
+
 * Teclado numérico
 
 ***
