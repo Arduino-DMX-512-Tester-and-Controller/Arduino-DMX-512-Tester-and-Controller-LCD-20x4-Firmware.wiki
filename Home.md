@@ -157,7 +157,7 @@ Herramienta Open Hardware, para pruebas y control de iluminación de espectácul
 - **C** Locate Channel, parpadea entre 0 y 255 el canal seleccionado
 - **D** Analog Value, permite cambiar el valor dinamicamente desde el encoder en el canal seleccionado
 - **#** Back light, enciende o apaga el backlight del LCD
-- ***** External Light, enciende o apaga la luz externa
+- * External Light, enciende o apaga la luz externa
 
 ## **Menu de opciones**
 
