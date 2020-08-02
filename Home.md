@@ -159,6 +159,8 @@ Herramienta Open Hardware, para pruebas y control de iluminación de espectácul
 - **#** Back light, enciende o apaga el backlight del LCD
 - External Light, enciende o apaga la luz externa
 
+***
+
 ## **Menu de opciones**
 
 El archivo [User Case Diagram](https://raw.githubusercontent.com/Arduino-DMX-512-Tester-and-Controller/Arduino-DMX-512-Tester-and-Controller-LCD-20x4-Firmware/master/User%20Case%20Diagram/User%20Case%20Diagram.pdf), muestra los menus y sub menus en el orden de seleccion
